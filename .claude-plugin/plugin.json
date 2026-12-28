@@ -1,0 +1,27 @@
+{
+  "name": "authbind",
+  "displayName": "AuthBind",
+  "version": "0.3.0",
+  "description": "Say what you are building, and Claude adds sign-in to it with AuthBind: user accounts, teams with roles, and plans. It sets everything up, writes the code, opens your app to real people, and looks after users. No technical knowledge needed.",
+  "author": {
+    "name": "IT KEY SOFTWARE",
+    "url": "https://authbind.com/"
+  },
+  "homepage": "https://authbind.com/",
+  "documentationUrl": "https://authbind.com/docs/",
+  "privacyPolicyUrl": "https://authbind.com/privacy/",
+  "termsOfServiceUrl": "https://authbind.com/terms/",
+  "supportUrl": "https://authbind.com/contact/",
+  "keywords": [
+    "authentication",
+    "sign-in",
+    "login",
+    "users",
+    "organizations",
+    "roles",
+    "oauth",
+    "subscriptions",
+    "react",
+    "nextjs"
+  ]
+}
