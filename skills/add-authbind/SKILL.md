@@ -36,7 +36,7 @@ A domain of their own for the sign-in page is a nice extra, not a must. set_doma
 
 ## What the user does alone
 
-Secret keys, payment, email and text message providers, refunds, prices, deleting, and the workspace's own plan and team are only in the AuthBind dashboard. get_dashboard_page gives the exact page and the steps. Give the user that one address with the steps in simple words, wait until they say it is done, and go on. A secret goes from the dashboard into the server's settings, never through this chat.
+Secret keys, payment, email and text message providers, refunds, prices, deleting users, organizations or applications, and the workspace's own plan and team are only in the AuthBind dashboard. get_dashboard_page gives the exact page and the steps. Give the user that one address with the steps in simple words, wait until they say it is done, and go on. A secret goes from the dashboard into the server's settings, never through this chat.
 
 ## More to do
 
