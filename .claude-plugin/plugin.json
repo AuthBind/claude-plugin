@@ -8,6 +8,8 @@
     "url": "https://authbind.com/"
   },
   "homepage": "https://authbind.com/",
+  "repository": "https://github.com/AuthBind/claude-plugin",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://authbind.com/docs/",
   "privacyPolicyUrl": "https://authbind.com/privacy/",
   "termsOfServiceUrl": "https://authbind.com/terms/",
